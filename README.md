@@ -13,16 +13,17 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 **Hidden**
 
 - Uncut Skill and Spirit Gems below level 20, and Uncut Support Gems
-- Essences, runes, idols and lineage gems of NeverSink's tier C, on top of the lower ones
+- Essences, runes, idols and lineage gems of NeverSink's tier C, on top of the lower ones, except those listed below
 - Unidentified gear below tier 5, and tier 5 gear outside of 64 chosen bases, rare or magic
 - Rare belts, except unidentified ones of tier 5, and the less useful amulets and rings. Special bases stay visible
 - Uniques whose base has no unique worth 2 Chaos Orbs, from the poe.ninja prices of 2026-12-31
 - Trial keys: Inscribed Ultimatum, Djinn Barya and the Test Baryas
-- Armourer's Scrap
 
 **Shown**
 
-- Regal Orb, Exalted Orb and Blacksmith's Whetstone
+- Regal Orb, Exalted Orb, Blacksmith's Whetstone, Armourer's Scrap and Arcanist's Etcher
+- Low tier essences worth 5 Exalted Orbs or more, from the poe.ninja prices of 2026-12-31: Essence of Command, Haste and the Body, Lesser Essence of Abrasion, Haste, Opulence and Ruin
+- Low tier runes above the same price: Iron, Body, Robust, Glacial, Rebirth, Resolve and Charging Rune, Lesser Iron, Body and Robust Rune, Greater Robust Rune
 - Uniques on Silk Robe, Moulded Mitts and Prismatic Ring
 - Gold from 500, instead of 2000
 
@@ -34,9 +35,9 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 | 200 | Chaos Orb, Orb of Chance, tier A currency, exceptional items, special waystones |
 | 125 | Tier B currency |
 | 100 | Vaal Orb, rare gear, normal bases to craft, tablets |
-| 75 | Tier C currency, such as Regal Orb |
+| 75 | Tier C currency, such as Gemcutter's Prism |
 | 50 | Magic gear, rare jewels, Verisium |
-| 40 | Exalted Orb, Blacksmith's Whetstone |
+| 40 | Exalted Orb, Regal Orb, Orb of Alchemy, Blacksmith's Whetstone, Armourer's Scrap, Arcanist's Etcher, the low tier essences and runes shown |
 | 0 | Tier 15 waystones |
 
 ## Updates
