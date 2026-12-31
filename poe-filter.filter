@@ -3686,9 +3686,20 @@ Show # %H5 $type->currency $tier->d !currency_d
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
+Show # %H5 $type->currency $tier->d !currency_d
+	Class == "Incubators" "Stackable Currency"
+	BaseType == "Blacksmith's Whetstone"
+	SetFontSize 40
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 240 180 100 255
+	PlayAlertSound 2 40
+	PlayEffect White
+	MinimapIcon 2 White Circle
+
 Hide # %H5 $type->currency $tier->d !currency_d
 	Class == "Incubators" "Stackable Currency"
-	BaseType == "Artificer's Orb" "Blacksmith's Whetstone" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Thaumaturgic Flux (Level 16)" "Venerable Starlit Ore" "Vorana's Crest of the Scythe"
+	BaseType == "Artificer's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Thaumaturgic Flux (Level 16)" "Venerable Starlit Ore" "Vorana's Crest of the Scythe"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255

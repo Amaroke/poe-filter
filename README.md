@@ -22,7 +22,7 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 
 **Shown**
 
-- Regal Orb and Exalted Orb
+- Regal Orb, Exalted Orb and Blacksmith's Whetstone
 - Uniques on Silk Robe, Moulded Mitts and Prismatic Ring
 - Gold from 500, instead of 2000
 
@@ -36,7 +36,7 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 | 100 | Vaal Orb, rare gear, normal bases to craft, tablets |
 | 75 | Tier C currency, such as Regal Orb |
 | 50 | Magic gear, rare jewels, Verisium |
-| 40 | Exalted Orb |
+| 40 | Exalted Orb, Blacksmith's Whetstone |
 | 0 | Tier 15 waystones |
 
 ## Updates
