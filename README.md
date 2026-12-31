@@ -13,25 +13,30 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 **Hidden**
 
 - Uncut Skill and Spirit Gems below level 20, and Uncut Support Gems
-- Essences, runes and idols of NeverSink's tier C, on top of the lower ones
+- Essences, runes, idols and lineage gems of NeverSink's tier C, on top of the lower ones
 - Unidentified gear below tier 5, and tier 5 gear outside of 64 chosen bases, rare or magic
-- Unidentified and rare belts, and the less useful amulets and rings. Special bases stay visible
+- Rare belts, except unidentified ones of tier 5, and the less useful amulets and rings. Special bases stay visible
+- Uniques whose base has no unique worth 2 Chaos Orbs, from the poe.ninja prices of 2026-12-31
 - Trial keys: Inscribed Ultimatum, Djinn Barya and the Test Baryas
 
 **Shown**
 
-- Regal Orb and Exalted Orb, without a sound
+- Regal Orb and Exalted Orb
+- Uniques on Silk Robe, Moulded Mitts and Prismatic Ring
 - Gold from 500, instead of 2000
 
 **Sounds**
 
 | Volume | Items |
 | --- | --- |
-| 300 | The best currency, uniques and fragments, level 20 Uncut Gems |
+| 300 | The best currency, such as Mirror of Kalandra and Divine Orb, the best uniques and fragments, level 20 Uncut Gems |
 | 200 | Chaos Orb, Orb of Chance, tier A currency, exceptional items, special waystones |
-| 100 | Tier B currency, rare gear, normal bases to craft, tablets |
-| 50 | Vaal Orb, magic gear, rare jewels, Verisium |
-| 0 | Tier C currency, tier 15 waystones |
+| 125 | Tier B currency |
+| 100 | Vaal Orb, rare gear, normal bases to craft, tablets |
+| 75 | Tier C currency, such as Regal Orb |
+| 50 | Magic gear, rare jewels, Verisium |
+| 40 | Exalted Orb |
+| 0 | Tier 15 waystones |
 
 ## Updates
 
