@@ -1123,18 +1123,18 @@ Show # %D6 $type->ut->rare $tier->j2a !gear_tieredjewellery
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Diamond
 
-#Show # %D7 $type->ut->rare $tier->j5b !exotics_btier
-#	UnidentifiedItemTier >= 5
-#	Rarity Rare
-#	BaseType == "Amber Amulet" "Azure Amulet" "Bloodstone Amulet" "Gold Ring" "Jade Amulet" "Lapis Amulet" "Lunar Amulet" "Pearl Ring" "Plate Belt" "Ruby Ring" "Sapphire Ring" "Stellar Amulet" "Topaz Ring" "Unset Ring" "Utility Belt"
-#	AreaLevel >= 65
-#	SetFontSize 42
-#	SetTextColor 0 240 190 255
-#	SetBorderColor 0 240 190 255
-#	SetBackgroundColor 0 75 30 255
-#	PlayAlertSound 3 300
-#	PlayEffect Blue
-#	MinimapIcon 0 Blue Diamond
+Show # %D7 $type->ut->rare $tier->j5b !exotics_btier
+	UnidentifiedItemTier >= 5
+	Rarity Rare
+	BaseType == "Plate Belt" "Utility Belt" "Double Belt" "Fine Belt" "Heavy Belt" "Long Belt" "Rawhide Belt"
+	AreaLevel >= 65
+	SetFontSize 42
+	SetTextColor 0 240 190 255
+	SetBorderColor 0 240 190 255
+	SetBackgroundColor 0 75 30 255
+	PlayAlertSound 3 100
+	PlayEffect Blue
+	MinimapIcon 0 Blue Diamond
 
 #Show # %D6 $type->ut->rare $tier->j4b !exotics_btier
 #	UnidentifiedItemTier >= 4
@@ -2573,7 +2573,7 @@ Show # %H7 $type->sockets->general $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -2662,7 +2662,7 @@ Show # %H6 $type->specialcurrency->wombgifts $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 75
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -2826,16 +2826,13 @@ Show # %H7 $type->gems->lineage $tier->b !uniques_x
 	PlayEffect Blue
 	MinimapIcon 1 Blue Star
 
-Show # %H6 $type->gems->lineage $tier->c !uniques_b
+Hide # %H6 $type->gems->lineage $tier->c !uniques_b
 	Class == "Skill Gems" "Support Gems"
 	BaseType == "Arakaali's Lust" "Arjun's Medal" "Atziri's Impatience" "Bhatair's Vengeance" "Cirel's Cultivation" "Daresso's Passion" "Guatelitzi's Ablation" "Helbrym's Hide" "Innocence's Ambition" "Kulemak's Dominion" "Kurgal's Leash" "Ngamahu's Fire" "Oisín's Oath" "Ratha's Assault" "Romira's Requital" "Sin's Lament" "Tacati's Ire" "Tawhoa's Tending" "Tul's Avalanche" "Varashta's Blessing" "Vilenta's Propulsion" "Vruun's Aftermath" "Vruun's Inevitability"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
 	SetBackgroundColor 53 13 13 255
-	PlayAlertSound 3 50
-	PlayEffect Brown
-	MinimapIcon 1 Brown Star
 
 #Show # %H5 $type->gems->lineage $tier->d !uniques_c
 #	Class == "Skill Gems" "Support Gems"
@@ -3636,7 +3633,7 @@ Show # %H7 $type->currency $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -3647,7 +3644,7 @@ Show # %H6 $type->currency $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 50
+	PlayAlertSound 2 100
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -3658,7 +3655,7 @@ Show # %H6 $type->currency $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 75
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -3669,7 +3666,7 @@ Show # %H5 $type->currency $tier->d !currency_d
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 240 180 100 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 40
 	PlayEffect White
 	MinimapIcon 2 White Circle
 
@@ -3744,7 +3741,7 @@ Show # %H7 $type->currency->emotions $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -3755,7 +3752,7 @@ Show # %H6 $type->currency->emotions $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 75
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -3826,7 +3823,7 @@ Show # %H7 $type->currency->catalysts $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -3837,7 +3834,7 @@ Show # %H6 $type->currency->catalysts $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 75
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -3910,7 +3907,7 @@ Show # %H7 $type->currency->essence $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -3988,7 +3985,7 @@ Show # %H7 $type->currency->omen $tier->b !currency_b
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 105 90 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Yellow
 	MinimapIcon 1 Yellow Circle
 
@@ -3999,7 +3996,7 @@ Show # %H6 $type->currency->omen $tier->c !currency_c
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 245 139 87 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 75
 	PlayEffect White
 	MinimapIcon 1 Yellow Circle
 
@@ -4073,9 +4070,217 @@ Show # $type->uniques $tier->t1 !apex_stier
 	PlayEffect Red
 	MinimapIcon 0 Red Star
 
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Trimmed Greaves"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Ashbark Talisman"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Ancient Leggings"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Death Mask"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Deified Crest Shield"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Engraved Bracers"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Fine Bracers"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Glacial Fortress"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Glass Shank"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Ultimate Life Flask"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Barbed Spear"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Pyrophyte Staff"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Stoic Sceptre"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Aeonic Quarterstaff"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Heavy Crown"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Furtive Wraps"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Grand Spear"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Hardwood Spear"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Trarthan Cannon"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Twilight Longsword"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Perching Staff"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Condemned Talisman"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Greatbow"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Warding Quarterstaff"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Pronged Spear"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # %H8 $type->uniques $tier->t2 !uniques_a
+	Rarity Unique
+	BaseType == "Permafrost Staff"
+	SetFontSize 45
+	SetTextColor 255 255 255 255
+	SetBorderColor 255 255 255 255
+	SetBackgroundColor 188 96 37 255
+
 Show # %H8 $type->uniques $tier->t2 !uniques_a
 	Rarity Unique
-	BaseType == "Aeonic Quarterstaff" "Ancient Leggings" "Array Buckler" "Ashbark Talisman" "Barbed Spear" "Blacksteel Tower Shield" "Brimmed Helm" "Composite Bow" "Condemned Talisman" "Death Mask" "Decorated Helm" "Deified Crest Shield" "Diamond" "Embroidered Gloves" "Engraved Bracers" "Featherweight Boots" "Fierce Greathelm" "Fine Bracers" "Furtive Wraps" "Garment" "Glacial Fortress" "Glass Shank" "Grand Regalia" "Grand Spear" "Greatbow" "Hardwood Spear" "Heartwood Shortbow" "Heavy Crown" "Intricate Crest Shield" "Ironclad Vestments" "Mail Belt" "Perching Staff" "Permafrost Staff" "Plumed Cap" "Primed Quiver" "Primordial Blade" "Pronged Spear" "Pyrophyte Staff" "Ritual Tablet" "Riveted Mitts" "Sanctuary Sword" "Scalper's Jacket" "Spired Greathelm" "Stoic Sceptre" "Temple Tablet" "Thawing Charm" "Totemic Greatclub" "Trarthan Cannon" "Tribal Bow" "Trimmed Greaves" "Twilight Longsword" "Two-Stone Ring" "Ultimate Life Flask" "Ultimate Mana Flask" "Vermeil Circlet" "Viper Cap" "Warding Quarterstaff"
+	BaseType == "Array Buckler" "Blacksteel Tower Shield" "Brimmed Helm" "Composite Bow" "Decorated Helm" "Diamond" "Embroidered Gloves" "Featherweight Boots" "Fierce Greathelm" "Garment" "Grand Regalia" "Heartwood Shortbow" "Intricate Crest Shield" "Ironclad Vestments" "Mail Belt" "Plumed Cap" "Primed Quiver" "Primordial Blade" "Ritual Tablet" "Riveted Mitts" "Sanctuary Sword" "Scalper's Jacket" "Spired Greathelm" "Temple Tablet" "Thawing Charm" "Totemic Greatclub" "Tribal Bow" "Two-Stone Ring" "Ultimate Mana Flask" "Vermeil Circlet" "Viper Cap"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -4156,9 +4361,49 @@ Show # $type->uniques $tier->multispecialhigh !uniques_x
 #	PlayEffect Purple
 #	MinimapIcon 0 Purple Star
 
+Hide # $type->uniques $tier->multispecial !uniques_x
+	Rarity Unique
+	BaseType == "Torment Club"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # $type->uniques $tier->multispecial !uniques_x
+	Rarity Unique
+	BaseType == "Ornate Belt"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # $type->uniques $tier->multispecial !uniques_x
+	Rarity Unique
+	BaseType == "Plate Belt"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # $type->uniques $tier->multispecial !uniques_x
+	Rarity Unique
+	BaseType == "Pearl Ring"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 188 96 37 255
+
+Hide # $type->uniques $tier->multispecial !uniques_x
+	Rarity Unique
+	BaseType == "Overseer Tablet"
+	SetFontSize 42
+	SetTextColor 0 0 0 255
+	SetBorderColor 0 0 0 255
+	SetBackgroundColor 188 96 37 255
+
 Show # $type->uniques $tier->multispecial !uniques_x
 	Rarity Unique
-	BaseType == "Amethyst Ring" "Bloodstone Amulet" "Gold Ring" "Jade Amulet" "Knight Armour" "Ornate Belt" "Overseer Tablet" "Pearl Ring" "Plate Belt" "Sapphire Ring" "Solar Amulet" "Stellar Amulet" "Torment Club" "Wide Belt"
+	BaseType == "Amethyst Ring" "Bloodstone Amulet" "Gold Ring" "Jade Amulet" "Knight Armour" "Sapphire Ring" "Solar Amulet" "Stellar Amulet" "Wide Belt"
 	SetFontSize 42
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -4222,17 +4467,39 @@ Show # $type->uniques $tier->corrupteduniques !uniques_b
 #	PlayEffect Brown
 #	MinimapIcon 1 Brown Star
 
+Show # %H5 $type->uniques $tier->t3boss !uniques_xbossdrop
+	Rarity Unique
+	BaseType == "Moulded Mitts" "Silk Robe"
+	SetFontSize 42
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 200
+	PlayEffect Brown
+	MinimapIcon 2 Blue Star
+
 Hide # %H5 $type->uniques $tier->t3boss !uniques_xbossdrop
 	Rarity Unique
-	BaseType == "Abyssal Signet" "Amber Amulet" "Cinched Boots" "Explorer Armour" "Fine Belt" "Grand Cuisses" "Grand Visage" "Lapis Amulet" "Moulded Mitts" "Omen Crest Shield" "Primal Markings" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Rotwood Oar" "Sacrificial Regalia" "Silk Robe" "Spiral Wraps" "Spiritbone Crown" "Twisted Wand" "Venerable Defender" "Veridical Chain" "Visceral Quiver"
+	BaseType == "Abyssal Signet" "Amber Amulet" "Cinched Boots" "Explorer Armour" "Fine Belt" "Grand Cuisses" "Grand Visage" "Lapis Amulet" "Omen Crest Shield" "Primal Markings" "Ravenous Staff" "Reflecting Staff" "Revered Vestments" "Rotwood Oar" "Sacrificial Regalia" "Spiral Wraps" "Spiritbone Crown" "Twisted Wand" "Venerable Defender" "Veridical Chain" "Visceral Quiver"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
 	SetBackgroundColor 53 13 13 255
 
+Show # %H5 $type->uniques $tier->t3 !uniques_b
+	Rarity Unique
+	BaseType == "Prismatic Ring"
+	SetFontSize 42
+	SetTextColor 188 96 37 255
+	SetBorderColor 188 96 37 255
+	SetBackgroundColor 53 13 13 255
+	PlayAlertSound 3 200
+	PlayEffect Brown
+	MinimapIcon 1 Brown Star
+
 Hide # %H5 $type->uniques $tier->t3 !uniques_b
 	Rarity Unique
-	BaseType == "Adorned Coat" "Altar Robe" "Amethyst Charm" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Visor" "Antidote Charm" "Antler Focus" "Arcane Raiment" "Azure Amulet" "Bloodletting Dagger" "Bolstered Mitts" "Breach Tablet" "Broadhead Quiver" "Bronze Greaves" "Burnished Gauntlets" "Chronal Sceptre" "Coffer Relic" "Conscripted Instrument" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Crude Bow" "Delirium Tablet" "Desolate Crossbow" "Double Belt" "Dousing Charm" "Emblem Crest Shield" "Exquisite Vest" "Face Mask" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Forked Spear" "Frigid Wand" "Fur Plate" "Gargantuan Life Flask" "Gilded Vestments" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Grounding Charm" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Iron Crown" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Lattice Sandals" "Lazuli Ring" "Leaden Greathammer" "Linen Belt" "Long Belt" "Lunar Amulet" "Magus Tiara" "Martyr Crown" "Pauascale Gloves" "Pelage Targe" "Plated Mace" "Prismatic Ring" "Reckoner Jacket" "Rope Cuffs" "Ruby Charm" "Sacral Quiver" "Sacrificial Mantle" "Sapphire Charm" "Seal Relic" "Searing Wand" "Secured Leggings" "Shortbow" "Siphoning Wand" "Smuggler Coat" "Solid Mask" "Sombre Gloves" "Spiked Club" "Spined Bracers" "Staunching Charm" "Stocky Mitts" "Stone Greaves" "Stone Tower Shield" "Studded Boots" "Tapestry Relic" "Topaz Charm" "Torn Gloves" "Utility Wraps" "Vaal Cuirass" "Velvet Cap" "Voodoo Focus" "Warden Bow" "Wrapped Greathelm"
+	BaseType == "Adorned Coat" "Altar Robe" "Amethyst Charm" "Amphora Relic" "Ancestral Mail" "Anchorite Garb" "Ancient Visor" "Antidote Charm" "Antler Focus" "Arcane Raiment" "Azure Amulet" "Bloodletting Dagger" "Bolstered Mitts" "Breach Tablet" "Broadhead Quiver" "Bronze Greaves" "Burnished Gauntlets" "Chronal Sceptre" "Coffer Relic" "Conscripted Instrument" "Corsair Cap" "Corvus Mantle" "Crimson Amulet" "Crude Bow" "Delirium Tablet" "Desolate Crossbow" "Double Belt" "Dousing Charm" "Emblem Crest Shield" "Exquisite Vest" "Face Mask" "Fanatic Bow" "Feathered Sandals" "Felt Cap" "Forked Spear" "Frigid Wand" "Fur Plate" "Gargantuan Life Flask" "Gilded Vestments" "Gold Circlet" "Goldcast Cuffs" "Goliath Greathelm" "Grounding Charm" "Heavy Bow" "Heraldric Tower Shield" "Heroic Armour" "Hunting Shoes" "Iron Crown" "Iron Greaves" "Jade Tiara" "Jewelled Gloves" "Lattice Sandals" "Lazuli Ring" "Leaden Greathammer" "Linen Belt" "Long Belt" "Lunar Amulet" "Magus Tiara" "Martyr Crown" "Pauascale Gloves" "Pelage Targe" "Plated Mace" "Reckoner Jacket" "Rope Cuffs" "Ruby Charm" "Sacral Quiver" "Sacrificial Mantle" "Sapphire Charm" "Seal Relic" "Searing Wand" "Secured Leggings" "Shortbow" "Siphoning Wand" "Smuggler Coat" "Solid Mask" "Sombre Gloves" "Spiked Club" "Spined Bracers" "Staunching Charm" "Stocky Mitts" "Stone Greaves" "Stone Tower Shield" "Studded Boots" "Tapestry Relic" "Topaz Charm" "Torn Gloves" "Utility Wraps" "Vaal Cuirass" "Velvet Cap" "Voodoo Focus" "Warden Bow" "Wrapped Greathelm"
 	SetFontSize 42
 	SetTextColor 188 96 37 255
 	SetBorderColor 188 96 37 255
@@ -4283,7 +4550,7 @@ Show # %H6 $type->currency->splinter $tier->t2 !fragments_splinter2
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 220 0 255 255
-	PlayAlertSound 2 100
+	PlayAlertSound 2 125
 	PlayEffect Purple
 	MinimapIcon 0 Red Kite
 
@@ -4295,7 +4562,7 @@ Show # %H6 $type->currency->splinter $tier->t3 !fragments_splinter3
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
 	SetBackgroundColor 180 75 225 255
-	PlayAlertSound 2 50
+	PlayAlertSound 2 75
 	PlayEffect Purple
 	MinimapIcon 1 Orange Kite
 
@@ -4307,7 +4574,7 @@ Show # %H6 $type->currency->splinter $tier->t4 !fragments_splinter4
 	SetTextColor 200 75 200 255
 	SetBorderColor 200 75 200 255
 	SetBackgroundColor 50 0 75
-	PlayAlertSound 2 0
+	PlayAlertSound 2 50
 	PlayEffect Purple Temp
 	MinimapIcon 1 Yellow Kite
 
@@ -4317,7 +4584,7 @@ Show # %H6 $type->currency->splinter $tier->t5 !fragments_splinter5
 	SetFontSize 38
 	SetTextColor 200 75 200 255
 	SetBorderColor 200 75 200 255
-	PlayAlertSound 2 0
+	PlayAlertSound 2 40
 	PlayEffect Purple Temp
 	MinimapIcon 1 White Kite
 
