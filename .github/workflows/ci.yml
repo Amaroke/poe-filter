@@ -1,0 +1,41 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  syntax:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check the filter syntax
+        run: |
+          awk '
+            BEGIN {
+              count = split("AlwaysShow AnyEnchantment AreaLevel BaseType Class Continue Corrupted DisableDropSound GemLevel HasExplicitMod HasVaalUniqueMod Height Identified ItemLevel MinimapIcon Mirrored PlayAlertSound PlayEffect Quality Rarity SetBackgroundColor SetBorderColor SetFontSize SetTextColor Sockets StackSize TwiceCorrupted UnidentifiedItemTier WaystoneTier Width", names, " ")
+              for (i = 1; i <= count; i++) known[names[i]] = 1
+            }
+            function fail(message) { printf "%s:%d: %s\n", FILENAME, FNR, message; errors++ }
+            { sub(/\r$/, ""); sub(/#.*/, "") }
+            NF == 0 { next }
+            $1 == "Show" || $1 == "Hide" { blocks++; next }
+            !($1 in known) { fail("unknown keyword " $1); next }
+            !blocks { fail($1 " outside of a block") }
+            gsub(/"/, "&") % 2 { fail("unclosed quote") }
+            END {
+              if (!blocks) { print "no block found"; errors++ }
+              exit errors > 0
+            }
+          ' poe-filter.filter
