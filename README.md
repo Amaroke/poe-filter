@@ -17,6 +17,7 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 - Unidentified gear below tier 5, and tier 5 gear outside of 64 chosen bases, rare or magic
 - Rare belts, except unidentified ones of tier 5, and the less useful amulets and rings. Special bases stay visible
 - Uniques whose base has no unique worth 2 Chaos Orbs, from the poe.ninja prices of 2026-12-31
+- Normal bases to craft, which NeverSink now leaves off at this level
 - Trial keys: Inscribed Ultimatum, Djinn Barya and the Test Baryas
 
 **Shown**
@@ -34,10 +35,10 @@ A quiet endgame loot filter for Path of Exile 2, built on the strictest level of
 | 300 | The best currency, such as Mirror of Kalandra and Divine Orb, the best uniques and fragments, level 20 Uncut Gems |
 | 200 | Chaos Orb, Orb of Chance, tier A currency, exceptional items, special waystones |
 | 125 | Tier B currency |
-| 100 | Vaal Orb, rare gear, normal bases to craft, tablets |
-| 75 | Tier C currency, such as Gemcutter's Prism |
+| 100 | Vaal Orb, rare gear, tablets |
+| 75 | Tier C currency, such as Gemcutter's Prism, and Blacksmith's Whetstone |
 | 50 | Magic gear, rare jewels, Verisium |
-| 40 | Exalted Orb, Regal Orb, Orb of Alchemy, Blacksmith's Whetstone, Armourer's Scrap, Arcanist's Etcher, the low tier essences and runes shown |
+| 40 | Exalted Orb, Regal Orb, Orb of Alchemy, Armourer's Scrap, Arcanist's Etcher, the low tier essences and runes shown |
 | 0 | Tier 15 waystones |
 
 ## Updates
